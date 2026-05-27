@@ -21,8 +21,13 @@ make_md_data <- function(smpl = NULL, exp1, exp2, pot = TRUE) {
   }
 
   md_data <- tibble::tibble(smpl, meas1 = exp1, meas2 = exp2) |>
-    dplyr::mutate(
-      meas_mean = (meas1 + meas2) / 2,
-      meas_diff = meas2 - meas1
-    )
+    if (pot) {
+      {
+        dplyr::across(startsWith("meas"), log10())
+      } |>
+        dplyr::mutate(
+          meas_mean = (meas1 + meas2) / 2,
+          meas_diff = meas2 - meas1
+        )
+    }
 }
