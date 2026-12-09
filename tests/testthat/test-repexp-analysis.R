@@ -112,3 +112,13 @@ test_that("input checks give clear errors", {
   neg$Exp1[2] <- -1
   expect_error(repexp_potency(neg), "greater than 0")
 })
+
+test_that("the analysis recovers a known MSD and MSR", {
+  withr::local_seed(2026)
+  eff <- suppressMessages(repexp_efficacy(exact_msd_data(20000, 20)))
+  expect_equal(eff$Stats$MSD, 20, tolerance = 0.02)
+  expect_equal(eff$Stats$MeanDiff, 0, tolerance = 0.5)
+  pot <- suppressMessages(repexp_potency(exact_msr_data(20000, 3)))
+  expect_equal(pot$Stats$MSR, 3, tolerance = 0.02)
+  expect_equal(pot$Stats$MeanRatio, 1, tolerance = 0.02)
+})

@@ -12,6 +12,7 @@ Statistical tools to validate in vitro bioassay performance and document reprodu
 Useful links:
 \itemize{
   \item \url{https://github.com/QualSci/assayqc}
+  \item \url{https://qualsci.github.io/assayqc/}
   \item Report bugs at \url{https://github.com/QualSci/assayqc/issues}
 }
 
@@ -23,6 +24,11 @@ Authors:
 \itemize{
   \item Jeffrey Weidner \email{jeff@qualsci.com} (\href{https://orcid.org/0000-0002-0439-5447}{ORCID}) [copyright holder]
   \item Dante Smith (Co-author of the Replicate-Experiment and Control Charting source code)
+}
+
+Other contributors:
+\itemize{
+  \item Philip Iversen (Statistical review of the analyses) [contributor]
 }
 
 }

@@ -33,6 +33,10 @@ tested in 2 independent runs), so the data sets look like real studies.
 As a result, \code{\link[=repexp_potency]{repexp_potency()}} on a large simulated set gives an MSR of
 about \eqn{MSR^{\sqrt{2}}}. This matches \code{msr_data()} in the source code,
 written for teaching data sets.
+
+Because of this extra spread, use \code{sim_msr()} for teaching and examples,
+not to check that an analysis recovers a known MSR. The package's own
+tests use a separate generator without the \eqn{\sqrt{2}} term.
 }
 \examples{
 set.seed(1)

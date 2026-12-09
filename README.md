@@ -78,7 +78,7 @@ report output. See [NEWS.md](NEWS.md) for the differences in behaviour.
 
 ## Authors
 
-Jeffrey Weidner and Dante Smith.
+Jeffrey Weidner and Dante Smith, with statistical review by Philip Iversen.
 
 ## Licence
 

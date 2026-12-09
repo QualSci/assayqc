@@ -52,6 +52,10 @@ check_positive <- function(x, arg) {
 #' about \eqn{MSR^{\sqrt{2}}}. This matches `msr_data()` in the source code,
 #' written for teaching data sets.
 #'
+#' Because of this extra spread, use `sim_msr()` for teaching and examples,
+#' not to check that an analysis recovers a known MSR. The package's own
+#' tests use a separate generator without the \eqn{\sqrt{2}} term.
+#'
 #' @param n Number of samples.
 #' @param msr Population minimum significant ratio, greater than 1.
 #' @param shift Fold shift applied to every `Exp2` value, to simulate a
@@ -99,6 +103,10 @@ sim_msr <- function(n, msr, shift = 1) {
 #'
 #' These match `msd_data()`, `msd_inact()` and `msd_act()` in the source
 #' code.
+#'
+#' Because of its extra spread, use `sim_msd()` for teaching and examples,
+#' not to check that an analysis recovers a known MSD. The package's own
+#' tests use a separate generator without the \eqn{\sqrt{2}} term.
 #'
 #' @param n Number of samples.
 #' @param msd Population minimum significant difference, in the units of

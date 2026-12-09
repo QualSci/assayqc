@@ -4,7 +4,8 @@
 #' testing. log10 potency is drawn from a normal distribution with mean
 #' `log10(potency)` and standard deviation `log10(msr) / (2 * sqrt(2))`, so
 #' that the MSR of the simulated data is `msr` (the MSR is
-#' 10^(2 * sqrt(2) * sd)).
+#' 10^(2 * sqrt(2) * sd)). Unlike [sim_msr()], it adds no extra teaching
+#' spread, so it can be used to check the analysis.
 #'
 #' @param n_runs Number of runs.
 #' @param potency True potency (positive).

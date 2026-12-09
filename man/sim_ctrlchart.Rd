@@ -37,7 +37,8 @@ Generates log-normal potencies for a series of runs, for teaching and
 testing. log10 potency is drawn from a normal distribution with mean
 \code{log10(potency)} and standard deviation \code{log10(msr) / (2 * sqrt(2))}, so
 that the MSR of the simulated data is \code{msr} (the MSR is
-10^(2 * sqrt(2) * sd)).
+10^(2 * sqrt(2) * sd)). Unlike \code{\link[=sim_msr]{sim_msr()}}, it adds no extra teaching
+spread, so it can be used to check the analysis.
 }
 \examples{
 set.seed(1)

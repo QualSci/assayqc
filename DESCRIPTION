@@ -5,7 +5,9 @@ Authors@R: c(
     person("Jeffrey", "Weidner", , "jeff@qualsci.com", role = c("aut", "cre", "cph"),
            comment = c(ORCID = "0000-0002-0439-5447")),
     person("Dante", "Smith", role = "aut",
-           comment = "Co-author of the Replicate-Experiment and Control Charting source code")
+           comment = "Co-author of the Replicate-Experiment and Control Charting source code"),
+    person("Philip", "Iversen", role = "ctb",
+           comment = "Statistical review of the analyses")
   )
 Description: Statistical tools to validate in vitro bioassay performance and
     document reproducibility over time, for efficacy and potency results,
@@ -20,7 +22,7 @@ Description: Statistical tools to validate in vitro bioassay performance and
     analyses behind the Assay Guidance Manual web tools. Results are returned
     as tibbles and 'ggplot2' plots, and simulators generate example data.
 License: MIT + file LICENSE
-URL: https://github.com/QualSci/assayqc
+URL: https://github.com/QualSci/assayqc, https://qualsci.github.io/assayqc/
 BugReports: https://github.com/QualSci/assayqc/issues
 Depends:
     R (>= 4.1.0)
@@ -34,8 +36,11 @@ Imports:
     tibble,
     utils
 Suggests:
+    knitr,
+    rmarkdown,
     testthat (>= 3.0.0),
     withr
+VignetteBuilder: knitr
 Config/testthat/edition: 3
 Encoding: UTF-8
 Language: en-US

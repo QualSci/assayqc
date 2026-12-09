@@ -45,6 +45,10 @@ standard deviation is \eqn{s = MSD / (2\sqrt{2})}, from
 
 These match \code{msd_data()}, \code{msd_inact()} and \code{msd_act()} in the source
 code.
+
+Because of its extra spread, use \code{sim_msd()} for teaching and examples,
+not to check that an analysis recovers a known MSD. The package's own
+tests use a separate generator without the \eqn{\sqrt{2}} term.
 }
 \examples{
 set.seed(1)

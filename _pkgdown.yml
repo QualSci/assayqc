@@ -1,0 +1,36 @@
+url: https://qualsci.github.io/assayqc/
+template:
+  bootstrap: 5
+
+reference:
+  - title: Replicate-Experiment
+    contents:
+      - repexp_efficacy
+      - repexp_potency
+      - repexp_stats
+      - plot_mean_difference
+      - plot_mean_ratio
+      - plot_correlation
+      - repexp_save
+  - title: Control Charting
+    contents:
+      - cc_report
+      - cc_report_type
+      - cc_individuals
+      - cc_replicates
+      - cc_msr
+      - cc_save
+  - title: Simulated data
+    contents:
+      - starts_with("sim_")
+  - title: Example data
+    contents:
+      - re_data
+      - cc_data
+
+articles:
+  - title: Explanations
+    navbar: Explanations
+    contents:
+      - replicate-experiment
+      - control-charting

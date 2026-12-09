@@ -14,7 +14,10 @@ analysis code behind the NIH Assay Guidance Manual web tools.
   `sim_msd()` use `log10(MSR) / 2` and `MSD / 2`, which adds the extra
   sqrt(2) variability expected in one specific Replicate-Experiment, for
   teaching data sets. `sim_msd_inactive()` and `sim_msd_active()` use
-  `MSD / (2 * sqrt(2))`. The help pages explain the difference.
+  `MSD / (2 * sqrt(2))`. The help pages explain the difference and say to
+  use `sim_msr()` and `sim_msd()` for teaching, not for checking that an
+  analysis recovers a known MSR or MSD. The package's tests check that with
+  a separate generator without the sqrt(2) term.
 * `repexp_save()` writes to the folder you give it, instead of always under
   `Reports/` in the working directory.
 * Inputs are checked, with clear errors for missing columns, missing values,
