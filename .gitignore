@@ -1,6 +1,9 @@
-.Rproj.user
-.Rhistory
-.Rdata
-.httr-oauth
+*.Rcheck/
+*.tar.gz
 .DS_Store
+.RData
+.Rdata
+.Rhistory
+.Rproj.user
+.httr-oauth
 .quarto

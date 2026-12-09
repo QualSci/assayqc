@@ -1,24 +1,44 @@
 Package: assayqc
-Title: Statistical Process Control Tools for In Vitro Biological Assays
+Title: Statistical Quality Control Tools for In Vitro Biological Assays
 Version: 0.0.0.9000
-Authors@R: 
-    person("Jeffrey", "Weidner", , "jeff@qualsci.com", role = c("aut", "cre"),
-           comment = c(ORCID = "0000-0002-0439-5447"))
-Description: Statistical tools to validate in vitro bioassay performance and 
-    document reproducibility over time for both efficacy and potency result 
-    types. The statistical analyses are based upon the recommendations from the
-    NIH Assay Guidance Manual. You provide the data, specify type of result the
-    assay produces, and select the analysis. These tools will generate the
-    summary statistics and data plots.
+Authors@R: c(
+    person("Jeffrey", "Weidner", , "jeff@qualsci.com", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0002-0439-5447")),
+    person("Dante", "Smith", role = "aut",
+           comment = "Co-author of the Replicate-Experiment and Control Charting source code")
+  )
+Description: Statistical tools to validate in vitro bioassay performance and
+    document reproducibility over time, for efficacy and potency results,
+    following the NIH Assay Guidance Manual. Replicate-Experiment functions
+    compare two runs of the same samples and report the minimum significant
+    difference (MSD) or ratio (MSR), the mean difference or ratio with
+    confidence limits, the limits of agreement and the correlation between
+    runs. Control charting functions track a reference compound's potency
+    across runs with Individuals and Moving Range charts or Xbar and S charts
+    built with 'qicharts2', flag runs outside the control limits or showing
+    a mean shift, and chart the cumulative and moving MSR. These are the
+    analyses behind the Assay Guidance Manual web tools. Results are returned
+    as tibbles and 'ggplot2' plots, and simulators generate example data.
 License: MIT + file LICENSE
-Encoding: UTF-8
-Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.2
-Suggests: 
-    testthat (>= 3.0.0)
+URL: https://github.com/QualSci/assayqc
+BugReports: https://github.com/QualSci/assayqc/issues
+Depends:
+    R (>= 4.1.0)
+Imports:
+    dplyr (>= 1.1.0),
+    ggplot2 (>= 3.5.0),
+    ggrepel,
+    qicharts2 (>= 0.7.0),
+    rlang,
+    stats,
+    tibble,
+    utils
+Suggests:
+    testthat (>= 3.0.0),
+    withr
 Config/testthat/edition: 3
-URL: https://github.com/Jeff-Qualsci/assayqc
-BugReports: https://github.com/Jeff-Qualsci/assayqc/issues
-Imports: 
-    dplyr,
-    tibble
+Encoding: UTF-8
+Language: en-US
+LazyData: true
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2
